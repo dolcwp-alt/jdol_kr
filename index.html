@@ -485,3 +485,832 @@
       flex-wrap: wrap;
       gap: 6px;
       margin-top: 6px;
+    }
+
+    .spec-tag {
+      font-size: 12px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      color: var(--text-sub);
+      padding: 4px 9px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .inquiry-inline-btn {
+      margin-top: 15px;
+      width: 100%;
+      padding: 11px;
+      border-radius: 10px;
+      border: 1px solid var(--primary);
+      background: #FFFFFF;
+      color: var(--primary);
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .inquiry-inline-btn:active {
+      background: var(--primary-light);
+    }
+
+    /* 서비스 파트너 카드 */
+    .info-card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      padding: 16px;
+    }
+
+    .partner-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 9px;
+    }
+
+    @media (min-width: 768px) {
+      .partner-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .partner-item {
+      background: var(--bg);
+      border-radius: 10px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      text-decoration: none;
+      border: 1px solid transparent;
+    }
+
+    .partner-item:active {
+      border-color: var(--primary);
+    }
+
+    .partner-name {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .partner-region {
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .partner-tel {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-top: 3px;
+    }
+
+    /* 오시는 길 (본사 / 용인센터) */
+    .location-item {
+      padding: 11px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .location-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .location-item:first-child {
+      padding-top: 0;
+    }
+
+    .loc-badge {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 5px;
+      background: var(--primary);
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .loc-badge.center {
+      background: #475569;
+    }
+
+    .loc-addr {
+      font-size: 13.5px;
+      color: var(--text-main);
+      font-weight: 500;
+      margin-bottom: 9px;
+      word-break: keep-all;
+    }
+
+    .loc-btn-row {
+      display: flex;
+      gap: 7px;
+    }
+
+    .mini-btn {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--text-sub);
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    /* 브로셔 PDF 다운로드 배너 */
+    .pdf-banner {
+      margin: 20px 16px 0;
+      background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+      color: #FFFFFF;
+      border-radius: 16px;
+      padding: 17px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-decoration: none;
+      box-shadow: var(--shadow);
+    }
+
+    .pdf-text-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .pdf-text-sub {
+      font-size: 12px;
+      color: #94A3B8;
+    }
+
+    .pdf-dl-badge {
+      background: var(--accent);
+      color: var(--primary-dark);
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 9px 14px;
+      border-radius: 10px;
+      flex-shrink: 0;
+    }
+
+    /* 푸터 */
+    .footer {
+      text-align: center;
+      padding: 26px 16px 18px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* 하단 고정 플로팅 바 (전체 폭 100%) */
+    .bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px;
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 10px;
+      z-index: 100;
+    }
+
+    .bottom-btn {
+      padding: 13px;
+      border-radius: 12px;
+      font-size: 14.5px;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .bottom-btn.save {
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .bottom-btn.call {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+
+    /* 토스트 알림 */
+    .toast {
+      position: fixed;
+      bottom: 80px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: rgba(15, 23, 42, 0.92);
+      color: #FFFFFF;
+      padding: 10px 18px;
+      border-radius: 24px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 200;
+      white-space: nowrap;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+<div class="app-container">
+  <!-- 1. 디지털 명함 헤더 (좌: 국문 / 우: 영문) -->
+  <header class="card-header">
+    <div class="brand-top">
+      <div class="brand-logo">Jwon <span class="cst">cst</span></div>
+      <div class="brand-tagline">Consulting · Service · Trading</div>
+    </div>
+
+    <div class="bilingual-card-grid">
+      <!-- 좌측: 국문 명함 -->
+      <div class="biz-card-panel">
+        <div class="profile-box">
+          <span class="panel-lang-badge">KOR</span>
+          <div class="company-name">
+            (주)제이원CST <span class="company-hanja">諸怡園CST</span>
+          </div>
+          <div class="person-title-row">
+            <span class="person-role">이사</span>
+            <span class="person-name">박 창 완</span>
+          </div>
+        </div>
+
+        <div class="contact-mini-list">
+          <div class="contact-mini-item">
+            <span class="contact-mini-label">휴대폰 (H.P)</span>
+            <a href="tel:010-2661-6960" class="contact-mini-val">010-2661-6960</a>
+          </div>
+          <div class="contact-mini-item">
+            <span class="contact-mini-label">대표전화 (Tel)</span>
+            <a href="tel:070-4739-9005" class="contact-mini-val">070-4739-9005~6</a>
+          </div>
+          <div class="contact-mini-item">
+            <span class="contact-mini-label">팩스 (Fax)</span>
+            <span class="contact-mini-val">02-6280-3796</span>
+          </div>
+          <div class="contact-mini-item">
+            <span class="contact-mini-label">이메일 (E-mail)</span>
+            <a href="mailto:cwpark@jwoncst.com" class="contact-mini-val">cwpark@jwoncst.com</a>
+          </div>
+          <div class="contact-addr-line">
+            <strong>본사:</strong> [17015] 경기도 용인시 기흥구 동백중앙로 16번길 16-4 에이스동백타워 1동 403호<br />
+            <strong>물류센터:</strong> [17042] 경기도 용인시 처인구 유림로 147번길 24
+          </div>
+        </div>
+      </div>
+
+      <!-- 우측: 영문 명함 -->
+      <div class="biz-card-panel">
+        <div class="profile-box">
+          <span class="panel-lang-badge">ENG</span>
+          <div class="company-name">
+            Jwon CST Co.,Ltd.
+          </div>
+          <div class="company-sub">Consulting / Service / Trading</div>
+          <div class="person-title-row">
+            <span class="person-role">Director</span>
+            <span class="person-name" style="font-size:21px; letter-spacing:0.2px;">C.W. PARK (Jonathan)</span>
+          </div>
+        </div>
+
+        <div class="contact-mini-list">
+          <div class="contact-mini-item">
+            <span class="contact-mini-label">H.P</span>
+            <a href="tel:+82-10-2661-6960" class="contact-mini-val">+82-10-2661-6960</a>
+          </div>
+          <div class="contact-mini-item">
+            <span class="contact-mini-label">Tel</span>
+            <a href="tel:+82-70-4739-9005" class="contact-mini-val">+82-70-4739-9005~6</a>
+          </div>
+          <div class="contact-mini-item">
+            <span class="contact-mini-label">Fax</span>
+            <span class="contact-mini-val">+82-2-6280-3796</span>
+          </div>
+          <div class="contact-mini-item">
+            <span class="contact-mini-label">E-mail</span>
+            <a href="mailto:cwpark@jwoncst.com" class="contact-mini-val">cwpark@jwoncst.com</a>
+          </div>
+          <div class="contact-addr-line">
+            <strong>Office:</strong> 1-dong, 403-ho, ACE Dongbaek Tower, 16-4, Dongbaekjungang-ro, 16beon-gil, Giheung-gu, Yongin-si, Gyeonggi-do, Republic of Korea, Zip Code : 17015<br />
+            <strong>Warehouse:</strong> 24, Yurim-ro 147beon-gil, Cheoin-gu, Yongin-si, Gyeonggi-do, Republic of Korea, Zip Code : 17042
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 원터치 액션 4버튼 -->
+    <div class="action-grid">
+      <a href="tel:010-2661-6960" class="action-btn primary-action">
+        <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+        전화걸기
+      </a>
+      <a href="sms:010-2661-6960?body=%5B(주)제이원CST%20모바일명함%5D%20제품%20및%20기술%20문의드립니다." class="action-btn">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/></svg>
+        문자문의
+      </a>
+      <button type="button" onclick="downloadVCard()" class="action-btn">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7.5v3m0 0v3m0-3h3m-3 0h-3m-2.25-4.125a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zM4 19.235v-.11a6.375 6.375 0 0112.75 0v.109A12.318 12.318 0 0110.374 21c-2.331 0-4.512-.645-6.374-1.766z"/></svg>
+        번호저장
+      </button>
+      <button type="button" onclick="shareCard()" class="action-btn">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7.217 10.907a2.25 2.25 0 100 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186l9.566-5.314m-9.566 7.5l9.566 5.314m0 0a2.25 2.25 0 103.935 2.186 2.25 2.25 0 00-3.935-2.186zm0-12.814a2.25 2.25 0 103.933-2.185 2.25 2.25 0 00-3.933 2.185z"/></svg>
+        명함공유
+      </button>
+    </div>
+  </header>
+
+  <!-- 2. 제품 카탈로그 섹션 -->
+  <section class="section">
+    <div class="section-header">
+      <h2 class="section-title">주요 취급 품목 카탈로그</h2>
+      <span class="section-sub">항목 터치 시 상세사양 확인</span>
+    </div>
+
+    <!-- 빠른 필터 칩 -->
+    <div class="chip-scroll" id="categoryChips">
+      <button class="filter-chip active" data-filter="all">전체 (7)</button>
+      <button class="filter-chip" data-filter="suspension">에어서스펜션</button>
+      <button class="filter-chip" data-filter="steering">조향/가변축</button>
+      <button class="filter-chip" data-filter="lamp">등화/램프</button>
+      <button class="filter-chip" data-filter="body">공구함/휀다</button>
+      <button class="filter-chip" data-filter="axle">엑슬/인디케이터</button>
+      <button class="filter-chip" data-filter="brake">브레이크/ECAS</button>
+      <button class="filter-chip" data-filter="ev">전기차/리타더</button>
+    </div>
+
+    <div class="catalog-list" id="catalogList">
+      
+      <!-- 01. 에어서스펜션 & 타이어맥스 -->
+      <article class="product-card open" data-category="suspension">
+        <div class="product-header" onclick="toggleCard(this)">
+          <div class="product-title-group">
+            <span class="product-badge">01 · AIR SUSPENSION & TIREMAAX</span>
+            <h3 class="product-name">에어서스펜션 & 타이어공기압 자동유지</h3>
+            <p class="product-summary">세계시장 점유율 1위 핸드릭슨(Hendrickson) 솔루션</p>
+          </div>
+          <svg class="chevron-icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </div>
+        <div class="product-body">
+          <div class="detail-block">
+            <div class="detail-block-title">트럭용 구동축 에어서스펜션</div>
+            <ul class="detail-list">
+              <li><strong>HAS (구동축용):</strong> 토크 반응형 서스펜션으로 가속 시 구동력·접지력 향상 및 휠 홉 현상 감소</li>
+              <li><strong>COMFORT AIR (구동축용):</strong> 초경량 설계로 안전하고 부드러운 승차감 제공</li>
+              <li>비포장·험로 운행 비율 최대 25%까지 적용 가능, 과하중 조건 견딤 (2,500Nm 이상 고토크 엔진 별도 검토)</li>
+            </ul>
+          </div>
+          <div class="detail-block">
+            <div class="detail-block-title">트레일러용 에어서스펜션 & 전용 엑슬</div>
+            <ul class="detail-list">
+              <li><strong>인트락스(INTRAAX) / HT 250 타입:</strong> 핸드릭슨 고유 디자인의 고내구성 서스펜션 및 전용 엑슬</li>
+            </ul>
+          </div>
+          <div class="detail-block">
+            <div class="detail-block-title">타이어 맥스 (TireMaax) - 공기압 자동 유지 시스템</div>
+            <ul class="detail-list">
+              <li>타이어 공기압 <strong>자동 주입과 배기가 모두 가능</strong>한 유일한 시스템</li>
+              <li>모든 타이어의 동일한 적정 공기압 유지를 통한 연비 절감 및 타이어 편마모 방지</li>
+            </ul>
+          </div>
+          <button class="inquiry-inline-btn" onclick="inquireProduct('에어서스펜션 / 타이어맥스')">이 제품군 견적·기술 문의하기 →</button>
+        </div>
+      </article>
+
+      <!-- 02. 조향 시스템 & 리프팅 가변축 -->
+      <article class="product-card" data-category="steering">
+        <div class="product-header" onclick="toggleCard(this)">
+          <div class="product-title-group">
+            <span class="product-badge">02 · STEERING & LIFTING AXLE</span>
+            <h3 class="product-name">조향 시스템 (EPS) & 가변축 리프팅</h3>
+            <p class="product-summary">전동식 파워스티어링 전 라인업 및 강제 축하강 시스템</p>
+          </div>
+          <svg class="chevron-icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </div>
+        <div class="product-body">
+          <div class="detail-block">
+            <div class="detail-block-title">전동식 조향 시스템 (EPS 라인업)</div>
+            <div class="tag-wrap">
+              <span class="spec-tag">P-EPS (Pinion)</span>
+              <span class="spec-tag">C-EPS (Column)</span>
+              <span class="spec-tag">R-EPS (Rack)</span>
+              <span class="spec-tag">DP-EPS (Double Pinion)</span>
+              <span class="spec-tag">BN EPS (Recirculating Ball)</span>
+            </div>
+          </div>
+          <div class="detail-block">
+            <div class="detail-block-title">트럭 리프팅 에어서스펜션 & 가변축 제어</div>
+            <ul class="detail-list">
+              <li><strong>리프팅 에어서스펜션:</strong> 차량 설계에 맞춘 탑마운팅(Top-mounting) 및 언더슬렁(Underslung) 타입</li>
+              <li><strong>가변축 강제 축하강 시스템:</strong> 적재 하중 및 주행 환경에 따른 안정적 축하중 분배</li>
+            </ul>
+          </div>
+          <button class="inquiry-inline-btn" onclick="inquireProduct('조향 시스템(EPS) / 가변축 리프팅')">이 제품군 견적·기술 문의하기 →</button>
+        </div>
+      </article>
+
+      <!-- 03. 램프 (등화장치) -->
+      <article class="product-card" data-category="lamp">
+        <div class="product-header" onclick="toggleCard(this)">
+          <div class="product-title-group">
+            <span class="product-badge">03 · COMMERCIAL VEHICLE LAMP</span>
+            <h3 class="product-name">상용차·트레일러 등화장치 (E-MARK 인증)</h3>
+            <p class="product-summary">국내 법규 완벽 충족, 원클릭 방수 올인원 하네스 시스템</p>
+          </div>
+          <svg class="chevron-icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </div>
+        <div class="product-body">
+          <div class="detail-block">
+            <div class="detail-block-title">핵심 특징</div>
+            <ul class="detail-list">
+              <li>전 제품 유럽 <strong>E-MARK 취득</strong> 및 대한민국 자동차 안전기준 법규 만족</li>
+              <li>원클릭 커넥터 방식의 간편한 연결, 탁월한 부식방지 및 완벽 방수 설계</li>
+            </ul>
+          </div>
+          <div class="detail-block">
+            <div class="detail-block-title">취급 품목 구성</div>
+            <div class="tag-wrap">
+              <span class="spec-tag">리어램프 (일체형/분리형)</span>
+              <span class="spec-tag">미등 시리즈</span>
+              <span class="spec-tag">번호등</span>
+              <span class="spec-tag">작업등</span>
+              <span class="spec-tag">반사경 시리즈</span>
+              <span class="spec-tag">뿔등 / 후진등</span>
+              <span class="spec-tag">올인원 램프 하네스 세트</span>
+            </div>
+          </div>
+          <button class="inquiry-inline-btn" onclick="inquireProduct('E-MARK 램프 및 하네스 세트')">이 제품군 견적·기술 문의하기 →</button>
+        </div>
+      </article>
+
+      <!-- 04. 공구함 & 휀다 & 스프레이버스터 -->
+      <article class="product-card" data-category="body">
+        <div class="product-header" onclick="toggleCard(this)">
+          <div class="product-title-group">
+            <span class="product-badge">04 · TOOLBOX & FENDER</span>
+            <h3 class="product-name">이태리 공구함 · 휀다 · 스프레이버스터</h3>
+            <p class="product-summary">견고함과 유러피안 디자인, 사이드가드 인증 및 물비산 저감</p>
+          </div>
+          <svg class="chevron-icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </div>
+        <div class="product-body">
+          <div class="detail-block">
+            <div class="detail-block-title">이태리 공구박스 (이중잠금시스템 & 사이드가드 인증)</div>
+            <ul class="detail-list">
+              <li><strong>버티고 (VERTIGO - 최고급형):</strong> 이태리 장인정신의 엘레강스한 디자인 (규격: 1000×500×470 / 800×450×470 / 600×450×470)</li>
+              <li><strong>마더트러커 (MOTHERTRUCKER - 경제형):</strong> 합리적 가격과 견고함 (규격: 1000×500×400 / 800×500×400 / 690×500×400 / 600×400×400 / 500×350×380 / 400×350×300)</li>
+            </ul>
+          </div>
+          <div class="detail-block">
+            <div class="detail-block-title">휀다 & 물비산 저감 장치</div>
+            <ul class="detail-list">
+              <li><strong>고급형 휀다 (사라카) / 일반형 휀다 (퀵락):</strong> 다양한 차종 대응 규격 및 휀다 봉·브라켓</li>
+              <li><strong>스프레이버스터 (SprayBuster):</strong> 우천 시 타이어 물 비산 획기적 저감</li>
+              <li>기타 액세서리: 소화기함, 램프 브라켓, 측면 미등</li>
+            </ul>
+          </div>
+          <button class="inquiry-inline-btn" onclick="inquireProduct('공구함 / 휀다 / 스프레이버스터')">이 제품군 견적·기술 문의하기 →</button>
+        </div>
+      </article>
+
+      <!-- 05. 엑슬 & 휠 너트 인디케이터 -->
+      <article class="product-card" data-category="axle">
+        <div class="product-header" onclick="toggleCard(this)">
+          <div class="product-title-group">
+            <span class="product-badge">05 · DISC AXLE & WHEEL SAFETY</span>
+            <h3 class="product-name">유럽 정통 디스크 엑슬 & 휠 안전 인디케이터</h3>
+            <p class="product-summary">Magnum+ 디스크 엑슬, 휠 너트 풀림·과열 감지, 휠 발란싱 비즈</p>
+          </div>
+          <svg class="chevron-icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </div>
+        <div class="product-body">
+          <div class="detail-block">
+            <div class="detail-block-title">유럽 정통 디스크 엑슬 (Magnum+)</div>
+            <ul class="detail-list">
+              <li>설계부터 생산까지 순수 유럽 정통 기술력 (Designed by, Made by Europe)으로 완성된 고성능 디스크 엑슬</li>
+            </ul>
+          </div>
+          <div class="detail-block">
+            <div class="detail-block-title">휠 너트 인디케이터 (Checkpoint)</div>
+            <ul class="detail-list">
+              <li><strong>휠 너트 풀림 육안 즉시 감지:</strong> 주행 중 휠 이탈 사고 사전 예방</li>
+              <li><strong>휠 내부 과열(125°C) 감지 기능:</strong> 브레이크 고착 및 베어링 이상 과열 조기 경보</li>
+              <li>생분해 친환경 소재 적용, 정교한 체결력 및 간편한 설치</li>
+            </ul>
+          </div>
+          <div class="detail-block">
+            <div class="detail-block-title">휠 발란싱 비즈 (Wheel Balancing Beads)</div>
+            <ul class="detail-list">
+              <li>타이어 내부에 주입하여 운행 중 틀어지는 휠 밸런스를 <strong>실시간 자동 보정</strong></li>
+            </ul>
+          </div>
+          <button class="inquiry-inline-btn" onclick="inquireProduct('디스크 엑슬 / 휠 너트 인디케이터')">이 제품군 견적·기술 문의하기 →</button>
+        </div>
+      </article>
+
+      <!-- 06. 브레이크 시스템 & ECAS -->
+      <article class="product-card" data-category="brake">
+        <div class="product-header" onclick="toggleCard(this)">
+          <div class="product-title-group">
+            <span class="product-badge">06 · BRAKE SYSTEM & ECAS</span>
+            <h3 class="product-name">브레이크 시스템 (SORL) & 전자 현가제어 (ECAS)</h3>
+            <p class="product-summary">사이버보안 지원 ECAS/TPMS, 무선리모콘, EMB 캘리퍼</p>
+          </div>
+          <svg class="chevron-icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </div>
+        <div class="product-body">
+          <div class="detail-block">
+            <div class="detail-block-title">ECAS (전자 현가시스템 컨트롤 - 사이버보안 지원)</div>
+            <ul class="detail-list">
+              <li>차고 상/하 정밀 높이 조절 및 주행높이 자동 복원</li>
+              <li>자주 쓰는 높이 메모리 저장 2개, 리프팅 축 상/하강 조절, 임시 멈춤 기능 지원 (무선 리모콘 연동)</li>
+            </ul>
+          </div>
+          <div class="detail-block">
+            <div class="detail-block-title">SORL 브레이크 및 전장 부품</div>
+            <ul class="detail-list">
+              <li>국내외 OEM 및 애프터마켓 검증 고품질 공압·전자 제어 부품</li>
+              <li><strong>주요 구성:</strong> TPMS(타이어공기압 감지, 사이버보안 지원), EMB 캘리퍼, ECU, 솔레노이드 밸브, 높이/압력 센서, 리프팅 챔버, 에어 호스</li>
+            </ul>
+          </div>
+          <button class="inquiry-inline-btn" onclick="inquireProduct('브레이크 시스템 / ECAS / TPMS')">이 제품군 견적·기술 문의하기 →</button>
+        </div>
+      </article>
+
+      <!-- 07. 전기차 부품 & 전자기식 리타더 -->
+      <article class="product-card" data-category="ev">
+        <div class="product-header" onclick="toggleCard(this)">
+          <div class="product-title-group">
+            <span class="product-badge">07 · EV PARTS & ELECTROMAGNETIC RETARDER</span>
+            <h3 class="product-name">전기버스·트럭 부품 & 전자기식 리타더</h3>
+            <p class="product-summary">Oil-free 전기에어콤프레서, 중대형 상용차 보조 브레이크</p>
+          </div>
+          <svg class="chevron-icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </div>
+        <div class="product-body">
+          <div class="detail-block">
+            <div class="detail-block-title">전자기식 리타더 (보조 브레이크 시스템)</div>
+            <ul class="detail-list">
+              <li>긴 내리막 경사로 주행 시 주브레이크 과열 및 <strong>페이드(Fading) 현상 획기적 예방</strong></li>
+              <li>주브레이크 사용 빈도 감소로 라이닝·디스크 수명 연장 및 정비 비용 절감</li>
+              <li>제동거리 단축 및 주브레이크 비상 고장 시에도 차량 감속을 통한 안전성 확보</li>
+            </ul>
+          </div>
+          <div class="detail-block">
+            <div class="detail-block-title">친환경 전기버스 / 전기트럭 전용 부품</div>
+            <div class="tag-wrap">
+              <span class="spec-tag">Oil-free 인버터+전기에어콤프레서 일체형</span>
+              <span class="spec-tag">Oil-free 전기에어콤프레서 독립형</span>
+              <span class="spec-tag">전기파워스티어링펌프 (EHPS)</span>
+              <span class="spec-tag">전기워터펌프 (EWP)</span>
+              <span class="spec-tag">EMB (전자기계식 브레이크)</span>
+            </div>
+          </div>
+          <button class="inquiry-inline-btn" onclick="inquireProduct('전자기식 리타더 / 전기차 전용 부품')">이 제품군 견적·기술 문의하기 →</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 원본 브로셔 PDF 다운로드 배너 -->
+  <a href="./2026제이원브로셔_20261104Rev1_1.pdf" target="_blank" class="pdf-banner">
+    <div>
+      <div class="pdf-text-title">📄 2026 (주)제이원CST 종합 브로셔</div>
+      <div class="pdf-text-sub">제품 이미지 및 상세 도면 원본 PDF 보기</div>
+    </div>
+    <span class="pdf-dl-badge">PDF 열기</span>
+  </a>
+
+  <!-- 3. 전국 서비스 파트너망 -->
+  <section class="section">
+    <div class="section-header">
+      <h2 class="section-title">전국 서비스 파트너</h2>
+      <span class="section-sub">터치 시 바로 전화 연결</span>
+    </div>
+
+    <div class="info-card">
+      <div class="partner-grid">
+        <a href="tel:010-2628-9067" class="partner-item">
+          <span class="partner-name">(주)강변</span>
+          <span class="partner-region">전남 광양시 광양읍</span>
+          <span class="partner-tel">010-2628-9067</span>
+        </a>
+        <a href="tel:010-2628-9067" class="partner-item">
+          <span class="partner-name">강변특장</span>
+          <span class="partner-region">전남 광양시 태인동</span>
+          <span class="partner-tel">010-2628-9067</span>
+        </a>
+        <a href="tel:010-8645-3266" class="partner-item">
+          <span class="partner-name">(주)국도특장</span>
+          <span class="partner-region">전북 김제시 백구면</span>
+          <span class="partner-tel">010-8645-3266</span>
+        </a>
+        <a href="tel:010-5469-9416" class="partner-item">
+          <span class="partner-name">동진특장</span>
+          <span class="partner-region">충북 제천시 강저로</span>
+          <span class="partner-tel">010-5469-9416</span>
+        </a>
+        <a href="tel:010-5057-0895" class="partner-item">
+          <span class="partner-name">삼일특장</span>
+          <span class="partner-region">경북 영천시 작산동</span>
+          <span class="partner-tel">010-5057-0895</span>
+        </a>
+        <a href="tel:010-4730-8046" class="partner-item">
+          <span class="partner-name">서해특장(평택)</span>
+          <span class="partner-region">경기 평택시 현덕면</span>
+          <span class="partner-tel">010-4730-8046</span>
+        </a>
+        <a href="tel:010-3224-4802" class="partner-item">
+          <span class="partner-name">서해특장(당진)</span>
+          <span class="partner-region">충남 당진시 신평면</span>
+          <span class="partner-tel">010-3224-4802</span>
+        </a>
+        <a href="tel:010-5467-4599" class="partner-item">
+          <span class="partner-name">청원특장</span>
+          <span class="partner-region">충북 청주시 현도면</span>
+          <span class="partner-tel">010-5467-4599</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 오시는 길 & 회사 정보 -->
+  <section class="section">
+    <div class="section-header">
+      <h2 class="section-title">본사 및 물류센터 안내</h2>
+      <span class="section-sub">www.jwoncst.com</span>
+    </div>
+
+    <div class="info-card">
+      <div class="location-item">
+        <span class="loc-badge">본사 (동백)</span>
+        <div class="loc-addr">[17015] 경기도 용인시 기흥구 동백중앙로 16번길 16-4 에이스동백타워 (지식산업센터) 1동 403호</div>
+        <div class="loc-btn-row">
+          <a href="https://map.naver.com/v5/search/경기도 용인시 기흥구 동백중앙로 16번길 16-4" target="_blank" class="mini-btn">네이버지도 보기</a>
+          <button type="button" onclick="copyText('경기도 용인시 기흥구 동백중앙로 16번길 16-4 에이스동백타워 1동 403호')" class="mini-btn">주소 복사</button>
+        </div>
+      </div>
+
+      <div class="location-item">
+        <span class="loc-badge center">용인센터</span>
+        <div class="loc-addr">[17042] 경기도 용인시 처인구 유림로 147번길 24</div>
+        <div class="loc-btn-row">
+          <a href="https://map.naver.com/v5/search/경기도 용인시 처인구 유림로 147번길 24" target="_blank" class="mini-btn">네이버지도 보기</a>
+          <button type="button" onclick="copyText('경기도 용인시 처인구 유림로 147번길 24')" class="mini-btn">주소 복사</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div>Fax: 02-6280-3796 | Web: www.jwoncst.com</div>
+    <div style="margin-top:4px;">COPYRIGHT © JWON CST. CO., LTD. ALL RIGHTS RESERVED.</div>
+  </footer>
+
+  <!-- 하단 고정 플로팅 액션바 -->
+  <div class="bottom-bar">
+    <button type="button" onclick="downloadVCard()" class="bottom-btn save">
+      📇 연락처 저장
+    </button>
+    <a href="tel:010-2661-6960" class="bottom-btn call">
+      📞 박창완 이사 바로통화
+    </a>
+  </div>
+
+  <!-- 알림 토스트 -->
+  <div id="toast" class="toast">복사되었습니다</div>
+</div>
+
+<script>
+  // 아코디언 열기/닫기
+  function toggleCard(headerEl) {
+    const card = headerEl.parentElement;
+    card.classList.toggle('open');
+  }
+
+  // 카테고리 필터링
+  const chips = document.querySelectorAll('.filter-chip');
+  const cards = document.querySelectorAll('.product-card');
+
+  chips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      chips.forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+
+      const filter = chip.getAttribute('data-filter');
+      cards.forEach(card => {
+        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+          card.style.display = 'block';
+          if (filter !== 'all') card.classList.add('open');
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+
+  // 특정 제품군 문자 문의 바로 연결
+  function inquireProduct(productName) {
+    const msg = `[(주)제이원CST 모바일명함] '${productName}' 관련 사양 및 견적 문의드립니다.`;
+    window.location.href = `sms:010-2661-6960?body=${encodeURIComponent(msg)}`;
+  }
+
+  // vCard(.vcf) 연락처 파일 생성 및 다운로드 (스마트폰 주소록 즉시 저장)
+  function downloadVCard() {
+    const vcard = [
+      'BEGIN:VCARD',
+      'VERSION:3.0',
+      'N:박;창완;;;',
+      'FN:(주)제이원CST 박창완 이사 (Director C.W. PARK / Jonathan)',
+      'ORG:(주)제이원CST / Jwon CST Co.,Ltd.',
+      'TITLE:이사 / Director',
+      'TEL;TYPE=CELL,VOICE:+82-10-2661-6960',
+      'TEL;TYPE=WORK,VOICE:+82-70-4739-9005',
+      'TEL;TYPE=WORK,FAX:+82-2-6280-3796',
+      'EMAIL;TYPE=PREF,INTERNET:cwpark@jwoncst.com',
+      'URL:http://www.jwoncst.com',
+      'ADR;TYPE=WORK:;;동백중앙로 16번길 16-4 에이스동백타워 1동 403호;용인시 기흥구;경기도;17015;대한민국',
+      'NOTE:상용차 에어서스펜션, 조향시스템, E-MARK 램프, 공구함/휀다, 유럽 디스크 엑슬, 휠 너트 인디케이터, 브레이크/ECAS, 전자기식 리타더',
+      'END:VCARD'
+    ].join('\n');
+
+    const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = '제이원CST_박창완이사.vcf';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+    showToast('연락처 파일(.vcf)이 다운로드되었습니다.');
+  }
+
+  // 명함 링크 공유하기
+  function shareCard() {
+    const shareData = {
+      title: '(주)제이원CST | 이사 박창완',
+      text: '(주)제이원CST 박창완 이사 모바일 명함 및 취급 품목 카탈로그입니다.',
+      url: window.location.href
+    };
+
+    if (navigator.share) {
+      navigator.share(shareData).catch(() => {});
+    } else {
+      copyText(window.location.href);
+      showToast('명함 링크가 복사되었습니다. 카톡에 붙여넣기 하세요!');
+    }
+  }
+
+  // 텍스트 클립보드 복사
+  function copyText(text) {
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(text).then(() => {
+        showToast('클립보드에 복사되었습니다.');
+      });
+    } else {
+      const temp = document.createElement('textarea');
+      temp.value = text;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand('copy');
+      document.body.removeChild(temp);
+      showToast('클립보드에 복사되었습니다.');
+    }
+  }
+
+  // 토스트 메시지 표시
+  function showToast(message) {
+    const toast = document.getElementById('toast');
+    toast.textContent = message;
+    toast.classList.add('show');
+    setTimeout(() => {
+      toast.classList.remove('show');
+    }, 2600);
+  }
+</script>
+</body>
+</html>
